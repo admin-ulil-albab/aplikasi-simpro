@@ -1,4 +1,4 @@
-/* Service worker cangkang Order SIMPRO.
+/* Service worker cangkang Orderan SIMPRO.
    Hanya menyimpan cangkang (halaman, manifest, ikon) supaya terbuka cepat dan menampilkan
    pesan "tidak ada koneksi" yang rapi. Apps Script dan permintaan ke Google tidak disentuh,
    jadi data order selalu diambil langsung dari server.
